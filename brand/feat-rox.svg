@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#14110e"/>
+  <rect x="64" y="56" width="1072" height="688" fill="none" stroke="#c89b5a" stroke-width="2"/>
+  <text x="108" y="180" fill="#c89b5a" font-family="Georgia, serif" font-size="22" letter-spacing="8">HYROX</text>
+  <text x="108" y="340" fill="#ede6da" font-family="Georgia, serif" font-size="92">After the Rox</text>
+  <text x="108" y="430" fill="#8f8679" font-family="Georgia, serif" font-size="28">Finish. Slowest station. One goal.</text>
+  <rect x="108" y="560" width="420" height="8" fill="#ede6da"/>
+  <rect x="108" y="584" width="280" height="8" fill="#c89b5a"/>
+  <rect x="108" y="608" width="160" height="8" fill="#ede6da"/>
+</svg>
